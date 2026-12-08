@@ -1,0 +1,3 @@
+Seed: wfcvhqpj
+Password start: 1673
+Password length: 16
